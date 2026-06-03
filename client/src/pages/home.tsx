@@ -414,7 +414,7 @@ export default function Home() {
                         </div>
                         <div>
                           <h3 className="font-semibold text-foreground">Email</h3>
-                          <p className="mt-2 text-sm leading-7 text-muted-foreground">info@royalark.com</p>
+                          <p className="mt-2 text-sm leading-7 text-muted-foreground">info@royalark-ke.com</p>
                         </div>
                       </div>
                     </CardContent>
@@ -528,7 +528,7 @@ export default function Home() {
         </section>
       </main>
 
-      <footer className="border-t border-border bg-[#1a120b] py-8 text-center text-sm text-white/70">
+      <footer className="border-t border-border bg-[#800080] py-8 text-center text-sm text-white/70">
         <p>© 2026 Royal Ark. All rights reserved.</p>
       </footer>
     </div>
